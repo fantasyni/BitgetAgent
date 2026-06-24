@@ -1,0 +1,14 @@
+﻿"""CLI help surface for BitgetAgent init."""
+
+from __future__ import annotations
+
+from click.testing import CliRunner
+
+from bitget_agent.cli.main import cli
+
+
+def test_init_help_includes_defaults_flag() -> None:
+    runner = CliRunner()
+    result = runner.invoke(cli, ["init", "--help"])
+    assert result.exit_code == 0
+    assert "--defaults" in result.output

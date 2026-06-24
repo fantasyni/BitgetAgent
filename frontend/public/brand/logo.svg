@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none"
+     shape-rendering="geometricPrecision" role="img" aria-label="BitgetAgent"
+     preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="g" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%"   stop-color="#1D4ED8" stop-opacity="0.72"/>
+      <stop offset="40%"  stop-color="#2563EB" stop-opacity="1.00"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.88"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Mark: a bold upward-pointing chevron inside a soft square frame.
+       The inner shape reads as both a rocket-ship / breakout move and
+       the letter "A" (Agent). The outer frame grounds it — risk-managed,
+       structured, deliberate. -->
+  <g stroke-linejoin="round">
+    <!-- Outer rounded square frame — platform / structure / safety -->
+    <rect x="104" y="104" width="304" height="304" rx="48"
+          stroke="url(#g)" stroke-width="24" fill="none" opacity="0.65"/>
+
+    <!-- Inner chevron — upward breakout / execution -->
+    <path d="
+      M 256 148
+      L 362 340
+      L 314 340
+      L 256 246
+      L 198 340
+      L 150 340
+      Z
+    " fill="url(#g)" opacity="0.92"/>
+  </g>
+
+  <!-- Pulse ring — autonomous agent awareness -->
+  <circle cx="256" cy="256" r="186" stroke="url(#g)" stroke-width="4"
+          fill="none" opacity="0.25"/>
+  <circle cx="256" cy="256" r="220" stroke="url(#g)" stroke-width="2"
+          fill="none" opacity="0.14"/>
+</svg>

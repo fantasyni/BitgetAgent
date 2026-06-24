@@ -1,0 +1,21 @@
+{
+  "wallet": {
+    "title": "Wallet",
+    "description": "View your Bitget account balances across spot and futures accounts.",
+    "tabAll": "All",
+    "tabSpot": "Spot",
+    "tabFutures": "Futures",
+    "totalValue": "Total Value",
+    "loadingAssets": "Loading account assets...",
+    "loadError": "Failed to load assets",
+    "loadErrorHint": "Check that your Bitget API credentials are configured and the MCP bridge is running.",
+    "empty": "No assets found",
+    "emptyHint": "Your account balance is empty or no assets are currently held.",
+    "refresh": "Refresh",
+    "refreshSuccess": "Balances refreshed",
+    "refreshError": "Failed to refresh balances",
+    "retry": "Retry",
+    "unavailable": "Account type not available",
+    "unavailableHint": "This account type is not supported in the demo/sandbox environment."
+  }
+}

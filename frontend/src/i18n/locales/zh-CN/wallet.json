@@ -1,0 +1,21 @@
+{
+  "wallet": {
+    "title": "钱包",
+    "description": "查看 Bitget 账户资产，涵盖现货和合约账户。",
+    "tabAll": "全部",
+    "tabSpot": "现货",
+    "tabFutures": "合约",
+    "totalValue": "总估值",
+    "loadingAssets": "正在加载账户资产...",
+    "loadError": "加载资产失败",
+    "loadErrorHint": "请检查 Bitget API 密钥是否已配置，MCP 桥是否正常运行。",
+    "empty": "暂无资产",
+    "emptyHint": "账户余额为空或当前未持有资产。",
+    "refresh": "刷新",
+    "refreshSuccess": "余额已刷新",
+    "refreshError": "刷新余额失败",
+    "retry": "重试",
+    "unavailable": "该账户类型不可用",
+    "unavailableHint": "模拟盘环境不支持此账户类型。"
+  }
+}
